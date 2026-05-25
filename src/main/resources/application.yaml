@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: dtn2509
+
+  datasource:
+    username: root
+    password: Long2001*
+    url: 'jdbc:mysql://127.0.0.1:3306/user_mng'
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        .hibernate.default_batch_fetch_size: 100
+server:
+  port: 8080
+
